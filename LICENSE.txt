@@ -1,0 +1,93 @@
+LOREFOUNDRY END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 DigitalSerpent. All rights reserved.
+
+Please read this End User License Agreement ("Agreement") carefully before installing or using
+LoreFoundry. By installing, copying or using LoreFoundry you agree to be bound by this Agreement.
+If you do not agree, do not install or use LoreFoundry.
+
+1. DEFINITIONS
+
+   "Software" means the LoreFoundry application, its installer, help, documentation and any
+   updates DigitalSerpent provides for it.
+   "DigitalSerpent", "we" and "us" mean the developer and licensor of the Software.
+   "You" means the person or organisation that installs or uses the Software.
+   "Your Content" means the worlds, writing, pictures and other material you create with or bring
+   into the Software, including .lore files and exports.
+
+2. LICENSE GRANT
+
+   Subject to this Agreement, DigitalSerpent grants you a limited, non-exclusive,
+   non-transferable, revocable license to install and use the Software on computers you own or
+   control, for your personal or internal business use.
+
+   The Software is licensed, not sold. DigitalSerpent and its licensors keep all right, title and
+   interest in the Software, including all copyrights, trademarks and other intellectual property
+   rights. All rights not expressly granted to you are reserved.
+
+3. RESTRICTIONS
+
+   Except as this Agreement allows or applicable law requires despite this limitation, you may
+   not:
+   (a) copy the Software, except for installation and one backup copy;
+   (b) sell, rent, lease, lend, sublicense, distribute, publish or otherwise make the Software
+       available to anyone else, including by hosting it as a service;
+   (c) modify, translate, adapt or create derivative works of the Software;
+   (d) reverse engineer, decompile or disassemble the Software, or try to discover its source
+       code;
+   (e) remove, alter or hide any copyright, trademark or other notice in the Software; or
+   (f) use the Software in violation of any law.
+
+4. YOUR CONTENT
+
+   Your Content belongs to you. DigitalSerpent claims no ownership of it. The Software stores
+   Your Content on your own computer; you are responsible for it and for keeping backups.
+
+5. THIRD-PARTY COMPONENTS
+
+   The Software includes third-party components (listed in Help > About LoreFoundry) that are
+   licensed to you under their own terms. Those terms govern your use of those components, and
+   nothing in this Agreement limits rights they give you.
+
+6. UPDATES
+
+   DigitalSerpent may, but need not, provide updates. Any update is covered by this Agreement
+   unless it comes with its own terms. The Software checks DigitalSerpent's release server for
+   updates when it starts, unless you turn this off; the check sends no information about you or
+   your worlds beyond what any web request does.
+
+7. TERMINATION
+
+   This Agreement lasts until terminated. It ends automatically if you fail to comply with any of
+   its terms. You may end it at any time by uninstalling and deleting the Software. When it ends
+   you must stop using the Software and delete all copies of it. Your Content remains yours.
+   Sections 2 (second paragraph), 4, 5, 8, 9 and 10 survive termination.
+
+8. NO WARRANTY
+
+   TO THE FULLEST EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE",
+   WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTY OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE OR NON-INFRINGEMENT. DIGITALSERPENT DOES NOT WARRANT
+   THAT THE SOFTWARE WILL BE ERROR-FREE OR UNINTERRUPTED, OR THAT IT WILL NOT LOSE OR DAMAGE DATA.
+
+9. LIMITATION OF LIABILITY
+
+   TO THE FULLEST EXTENT PERMITTED BY LAW, IN NO EVENT WILL DIGITALSERPENT OR ITS LICENSORS BE
+   LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR ANY LOSS
+   OF DATA, PROFITS, REVENUE OR GOODWILL, ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS
+   AGREEMENT, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. DIGITALSERPENT'S TOTAL
+   LIABILITY FOR ALL CLAIMS WILL NOT EXCEED THE AMOUNT YOU PAID FOR THE SOFTWARE, IF ANY.
+
+   Some jurisdictions do not allow the exclusion of certain warranties or the limitation of
+   certain damages, so some of the above may not apply to you. You may have other rights that
+   vary by jurisdiction, and this Agreement does not limit rights that cannot be waived.
+
+10. GENERAL
+
+   This Agreement is the entire agreement between you and DigitalSerpent about the Software and
+   replaces any earlier understanding. If any part of it is found unenforceable, that part will
+   be enforced to the extent possible and the rest remains in effect. A failure to enforce any
+   part is not a waiver. You may not assign this Agreement without DigitalSerpent's written
+   consent.
+
+All trademarks mentioned in the Software belong to their respective owners.
