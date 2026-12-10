@@ -110,7 +110,7 @@ kbd {
 /* screenshots */
 .shot { margin: 0; }
 .shot-frame {
-  display: block; position: relative; aspect-ratio: 16 / 10; overflow: hidden;
+  display: block; position: relative; aspect-ratio: 1586 / 993; overflow: hidden;
   border: 1px solid var(--rule-2); border-radius: 6px; background: var(--bg-3);
 }
 .shot-frame img { width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform 0.3s ease; }
@@ -253,6 +253,7 @@ mark { background: rgba(245, 165, 36, 0.28); color: inherit; border-radius: 2px;
 /* colophon */
 .colophon { border-top: 1px solid var(--rule); background: #0f0f12; padding: 3.5rem 0 2rem; }
 .colophon-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; }
+.studio-logo { width: 96px; height: 96px; border-radius: 6px; border: 1px solid var(--rule-2); margin-bottom: 1rem; }
 .studio-mark { font: 600 1rem var(--mono); letter-spacing: 0.3em; color: var(--violet); margin-bottom: 0.9rem; }
 .studio p:not(.studio-mark) { color: var(--muted); font-size: 1rem; max-width: 26rem; }
 .colophon-links { display: flex; flex-direction: column; gap: 0.35rem; }

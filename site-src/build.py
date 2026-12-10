@@ -70,6 +70,7 @@ def page(name, title, desc, body):
 <footer class="colophon">
   <div class="wrap colophon-grid">
     <div class="studio">
+      <img class="studio-logo" src="assets/digitalserpent-mark.png" alt="DigitalSerpent logo: a ram's skull with a serpent coiled through it" width="96" height="96" loading="lazy">
       <p class="studio-mark">DIGITALSERPENT</p>
       <p>LoreFoundry is designed, built and published by DigitalSerpent.</p>
     </div>
@@ -118,14 +119,17 @@ SHOTS = [
     ("continuity", "Continuity check", "Finds the contradictions: people at events after they died, children older than their parents."),
     ("generators", "Random generators", "NPCs, taverns, rumours and loot that pull in your world's own people and places."),
     ("goto", "Go to anything", "Ctrl+P jumps to any profile, event, chapter, map or glossary word, even from initials."),
+    ("statblock", "Stat blocks", "d20-style stat blocks for characters and creatures, laid out like a printed one, with the sums done for you."),
     ("theme-parchment", "Parchment theme", "One of nine built-in looks. Make your own in the theme editor."),
+    ("theme-dark-fantasy", "Dark Fantasy theme", "Gold on near-black. The dashboard, re-dressed."),
+    ("theme-clean", "Clean theme", "The light look, here on a family tree."),
 ]
 
 
 def shot(slug, title, caption, cls="shot", heading="h3"):
     return f"""<figure class="{cls}">
   <a class="shot-frame" href="screenshots/{slug}.png" data-lightbox data-caption="{html.escape(title)}: {html.escape(caption)}">
-    <img src="screenshots/{slug}.png" alt="LoreFoundry screenshot: {html.escape(title.lower())}" loading="lazy" width="1600" height="1000">
+    <img src="screenshots/{slug}.png" alt="LoreFoundry screenshot: {html.escape(title.lower())}" loading="lazy" width="1586" height="993">
     <span class="shot-missing" aria-hidden="true">{html.escape(title)}</span>
   </a>
   <figcaption><{heading}>{html.escape(title)}</{heading}><p>{html.escape(caption)}</p></figcaption>
@@ -306,7 +310,7 @@ gallery_body = f"""
 <section class="wrap page-head">
   <p class="kicker">Screenshots</p>
   <h1>LoreFoundry, as it looks</h1>
-  <p class="lede-sm">Taken from one of the starter worlds that comes with the app, in the default Midnight theme unless noted. Click any picture to see it full size.</p>
+  <p class="lede-sm">Taken from a world built on the app's Fantasy starter, in the default Midnight theme unless noted. Click any picture to see it full size.</p>
 </section>
 <section class="wrap gallery">
 {"".join(shot(*s) for s in SHOTS)}
@@ -469,7 +473,7 @@ os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
 os.makedirs(os.path.join(OUT, "screenshots"), exist_ok=True)
 for f in ("style.css", "site.js"):
     shutil.copy(os.path.join(HERE, f), os.path.join(OUT, f))
-for f in ("banner.png", "icon.png", "social-preview.png"):
+for f in ("banner.png", "icon.png", "social-preview.png", "digitalserpent-mark.png"):
     shutil.copy(os.path.join(HERE, "..", "assets", f), os.path.join(OUT, "assets", f))
 open(os.path.join(OUT, ".nojekyll"), "w").close()
 DESC = "LoreFoundry is a Windows app by DigitalSerpent for organising the characters, places, factions and history of fictional worlds, and writing the stories set in them."
