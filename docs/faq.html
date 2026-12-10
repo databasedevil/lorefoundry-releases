@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ · LoreFoundry</title>
+<meta name="description" content="Answers to common questions about installing LoreFoundry, where your worlds are saved, updates, and what it can do.">
+<meta property="og:title" content="FAQ · LoreFoundry">
+<meta property="og:description" content="Answers to common questions about installing LoreFoundry, where your worlds are saved, updates, and what it can do.">
+<meta property="og:image" content="https://databasedevil.github.io/lorefoundry-releases/assets/social-preview.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#131317">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-faq">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="brand" href="index.html">
+      <img src="assets/icon.png" alt="" width="36" height="36">
+      <span class="brand-name">LoreFoundry</span>
+      <span class="brand-by">by DigitalSerpent</span>
+    </a>
+    <nav class="nav" aria-label="Site"><a href="index.html">Overview</a><a href="features.html">Features</a><a href="gallery.html">Screenshots</a><a href="help.html">Help</a><a href="faq.html" aria-current="page">FAQ</a></nav>
+    <a class="nav-download" href="index.html#download">Download</a>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap page-head">
+  <p class="kicker">FAQ</p>
+  <h1>Questions people ask</h1>
+  <p class="lede-sm">Short answers about installing LoreFoundry, where your work lives and what it can do. For step-by-step instructions, see the <a href="help.html">help</a>.</p>
+</section>
+<div class="wrap faq">
+<section class="faq-group" id="getting-it"><h2><span class="node" aria-hidden="true"></span>Getting it</h2><details id="getting-it-1"><summary>What does LoreFoundry run on?</summary><div class="answer"><p>Windows 10 and Windows 11, 64-bit. It needs a few hundred MB of disk space and nothing else: .NET is built in, and the WebView2 component it uses for pages comes with Windows.</p></div></details><details id="getting-it-2"><summary>Installer or portable zip?</summary><div class="answer"><p>Most people should use the installer, <code>LoreFoundry-win-Setup.exe</code>. It installs for your Windows account only, adds Start menu and desktop shortcuts, and opens <code>.lore</code> files with LoreFoundry. The <a href="https://github.com/databasedevil/lorefoundry-releases/releases/latest/download/LoreFoundry-win-Portable.zip">portable zip</a> runs from any folder you can write to, such as a USB stick, and still updates itself.</p></div></details><details id="getting-it-3"><summary>Do I need administrator rights?</summary><div class="answer"><p>No. The installer puts LoreFoundry in your own user folder, so it never asks for them.</p></div></details><details id="getting-it-4"><summary>Windows says it protected my PC. Is that normal?</summary><div class="answer"><p>Yes, for now. LoreFoundry isn't code-signed yet, so Windows SmartScreen warns about an unrecognised app the first time you run the installer. Click <strong>More info</strong>, then <strong>Run anyway</strong>. You'll only see it once; updates install without the warning.</p></div></details><details id="getting-it-5"><summary>How do updates work?</summary><div class="answer"><p>When LoreFoundry starts it quietly checks for a new version and downloads it in the background. The status bar tells you when it's ready, and you can restart into it straight away or let it install the next time you open the app. Your work is saved first. You can turn the check off in <strong>Help → Check for Updates</strong>.</p></div></details><details id="getting-it-6"><summary>How do I uninstall it?</summary><div class="answer"><p>Open <strong>Settings → Apps → Installed apps</strong> in Windows, find LoreFoundry and choose Uninstall. Your worlds are separate files, so they stay where they are.</p></div></details></section>
+<section class="faq-group" id="your-worlds"><h2><span class="node" aria-hidden="true"></span>Your worlds</h2><details id="your-worlds-1"><summary>Where is my world saved?</summary><div class="answer"><p>In one <code>.lore</code> file, wherever you chose to save it. Pictures, maps, timelines and chapters are all inside it. To back it up or move it to another computer, copy that file.</p></div></details><details id="your-worlds-2"><summary>Does it need the internet?</summary><div class="answer"><p>Only to check for updates. Everything else works offline, and the update check sends nothing about you or your worlds.</p></div></details><details id="your-worlds-3"><summary>Who owns what I write?</summary><div class="answer"><p>You do. The license covers the app, not the worlds and writing you make with it.</p></div></details><details id="your-worlds-4"><summary>Can I get my world out of LoreFoundry?</summary><div class="answer"><p>Yes. <strong>File → Export</strong> writes a folder of Markdown notes that opens as an Obsidian vault, or a single self-contained web page. A book can be exported as one manuscript in Word, Markdown or plain text.</p></div></details><details id="your-worlds-5"><summary>Can I bring in notes I already have?</summary><div class="answer"><p><strong>File → Import</strong> reads an Obsidian vault or any folder of Markdown notes, a World Anvil export (the .zip), or a Word document, either as a manuscript or as profiles. You see everything before it's added, and names already in your world are left alone.</p></div></details><details id="your-worlds-6"><summary>I changed something by mistake. Can I undo it?</summary><div class="answer"><p>Every profile keeps its earlier versions. Open <strong>Profile → History…</strong> (<span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>H</kbd></span>), pick a version and restore it. Deleted profiles come back from <strong>Profile → Deleted Profiles…</strong>.</p></div></details><details id="your-worlds-7"><summary>How big can a world get?</summary><div class="answer"><p>Big. Search is indexed, so it stays instant across tens of thousands of profiles, and long lists and the relationship graph load in pieces.</p></div></details></section>
+<section class="faq-group" id="using-it"><h2><span class="node" aria-hidden="true"></span>Using it</h2><details id="using-it-1"><summary>Is it for novels or for tabletop games?</summary><div class="answer"><p>Both. Writers get a manuscript editor, plot board and point-of-view tracking. Game masters get session notes, random generators, stat blocks and an initiative tracker. They share the same world, so use whichever half you need.</p></div></details><details id="using-it-2"><summary>Can I work on a world with someone else?</summary><div class="answer"><p>Yes, without a server. Each writer keeps their own copy and swaps small change packages through <strong>File → Co-writers</strong>, by hand or through a shared folder such as OneDrive or Dropbox. When you've both changed the same thing, LoreFoundry shows both so you can pick.</p></div></details><details id="using-it-3"><summary>Can I use my own calendar?</summary><div class="answer"><p>Yes: your own months, leap days, weekdays, eras and moons. You can keep several calendars side by side and convert dates between them.</p></div></details><details id="using-it-4"><summary>Can I add my own kinds of thing?</summary><div class="answer"><p>Any type you like, with its own fields, under <strong>World → Profile Types…</strong>. Plugins can add types, generators and exporters too.</p></div></details><details id="using-it-5"><summary>Is it accessible?</summary><div class="answer"><p>Under <strong>File → Settings → Accessibility</strong> you can scale the whole app up to 200%, switch to a dyslexia-friendly font with wider spacing, and use a high contrast theme that follows Windows. Every box and view has a name for screen readers, and every main command has a shortcut you can change.</p></div></details></section>
+<section class="faq-group" id="help-and-the-app-itself"><h2><span class="node" aria-hidden="true"></span>Help and the app itself</h2><details id="help-and-the-app-itself-1"><summary>Where&#x27;s the manual?</summary><div class="answer"><p>Press <span class="keys"><kbd>F1</kbd></span> in LoreFoundry for searchable help on every feature. The same help is on this site: <a href="help.html">LoreFoundry help</a>.</p></div></details><details id="help-and-the-app-itself-2"><summary>Something went wrong. What should I send?</summary><div class="answer"><p><a href="https://github.com/databasedevil/lorefoundry-releases/issues">Open an issue</a> describing what you did and what happened. If LoreFoundry crashed, the details are saved to <code>%AppData%\LoreFoundry\crash.log</code>; attaching that file helps a lot.</p></div></details><details id="help-and-the-app-itself-3"><summary>Is LoreFoundry open source?</summary><div class="answer"><p>No. LoreFoundry is proprietary software by DigitalSerpent, licensed under its <a href="https://github.com/databasedevil/lorefoundry-releases/blob/main/LICENSE.txt">End User License Agreement</a>, which you accept the first time it runs. The public repository holds release builds only.</p></div></details><details id="help-and-the-app-itself-4"><summary>Who makes it?</summary><div class="answer"><p>DigitalSerpent designs, builds and publishes LoreFoundry. <strong>Help → About LoreFoundry</strong> shows the version and the full credits.</p></div></details></section>
+<p class="faq-more">Didn't find it? <a href="https://github.com/databasedevil/lorefoundry-releases/issues">Ask on GitHub</a>.</p>
+</div>
+
+</main>
+<footer class="colophon">
+  <div class="wrap colophon-grid">
+    <div class="studio">
+      <p class="studio-mark">DIGITALSERPENT</p>
+      <p>LoreFoundry is designed, built and published by DigitalSerpent.</p>
+    </div>
+    <nav class="colophon-links" aria-label="Footer">
+      <p class="label">The app</p>
+      <a href="https://github.com/databasedevil/lorefoundry-releases/releases/latest">Releases and notes</a>
+      <a href="https://github.com/databasedevil/lorefoundry-releases/blob/main/LICENSE.txt">License agreement</a>
+      <a href="help.html#updates">How updates work</a>
+    </nav>
+    <nav class="colophon-links" aria-label="Support">
+      <p class="label">Support</p>
+      <a href="help.html">Help</a>
+      <a href="faq.html">FAQ</a>
+      <a href="https://github.com/databasedevil/lorefoundry-releases/issues">Report a problem</a>
+    </nav>
+  </div>
+  <div class="wrap colophon-base">
+    <p>Copyright &copy; 2026 DigitalSerpent. All rights reserved. LoreFoundry is proprietary software, licensed under its End User License Agreement. The worlds you make with it are yours.</p>
+  </div>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>
